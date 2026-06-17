@@ -1,0 +1,9 @@
+text,label
+"Verify your account immediately by clicking this link",phishing
+"Your bank account has been suspended",phishing
+"Claim your free gift card now",phishing
+"Urgent login required",phishing
+"Meeting scheduled for tomorrow at 10 AM",safe
+"Please find attached the project report",safe
+"Happy birthday wishes from our team",safe
+"Your interview is scheduled next week",safe
